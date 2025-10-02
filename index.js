@@ -40,6 +40,10 @@ const githubData = {
   "updated_at": "2025-09-26T03:34:30Z"
 }
 
+app.get('/', (req, res) => {
+  res.send('Hello World!')
+})
+
 app.get('/twitter', (req, res) => {
   res.send('hiteshdotcom')
 })
